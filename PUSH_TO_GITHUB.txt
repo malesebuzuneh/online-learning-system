@@ -1,0 +1,72 @@
+========================================
+PUSH YOUR PROJECT TO GITHUB
+========================================
+
+Your GitHub Account: https://github.com/malesebuzuneh
+
+STEP 1: Create Repository on GitHub
+------------------------------------
+1. Go to: https://github.com/new
+2. Repository name: online-learning-system
+3. Description: Full-stack online learning platform with Laravel backend and Next.js frontend
+4. Choose Public or Private
+5. DO NOT check "Add a README file"
+6. Click "Create repository"
+
+STEP 2: Run These Commands in Command Prompt
+---------------------------------------------
+Copy and paste these commands one by one:
+
+git remote add origin https://github.com/malesebuzuneh/online-learning-system.git
+git branch -M main
+git push -u origin main
+
+STEP 3: Authentication
+----------------------
+When prompted:
+- Username: malesebuzuneh
+- Password: Use a Personal Access Token (NOT your GitHub password)
+
+To create a Personal Access Token:
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token (classic)"
+3. Give it a name: "Online Learning System"
+4. Select scope: "repo" (check the box)
+5. Click "Generate token"
+6. COPY THE TOKEN (you won't see it again!)
+7. Use this token as your password when pushing
+
+STEP 4: Verify Upload
+---------------------
+After pushing, visit:
+https://github.com/malesebuzuneh/online-learning-system
+
+You should see all your files!
+
+========================================
+FUTURE UPDATES
+========================================
+
+After making changes to your code:
+
+git add .
+git commit -m "Description of changes"
+git push
+
+========================================
+TROUBLESHOOTING
+========================================
+
+If you get "remote origin already exists":
+git remote remove origin
+git remote add origin https://github.com/malesebuzuneh/online-learning-system.git
+
+If you get authentication errors:
+- Make sure you're using a Personal Access Token, not your password
+- Generate a new token at: https://github.com/settings/tokens
+
+If you want to change repository name:
+- Just use a different name in the URL above
+- Example: https://github.com/malesebuzuneh/YOUR-REPO-NAME.git
+
+========================================
